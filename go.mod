@@ -1,6 +1,6 @@
 module sigs.k8s.io/cloud-provider-equinix-metal
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/equinix/equinix-sdk-go v0.61.0
@@ -9,7 +9,7 @@ require (
 	github.com/pallinder/go-randomdata v1.2.0
 	go.universe.tf/metallb v0.15.2
 	golang.org/x/exp v0.0.0-20240719175910-8a7402abbf56
-	golang.org/x/oauth2 v0.33.0
+	golang.org/x/oauth2 v0.36.0
 	k8s.io/api v0.34.3
 	k8s.io/apimachinery v0.34.3
 	k8s.io/client-go v0.34.3
